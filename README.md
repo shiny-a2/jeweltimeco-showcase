@@ -30,6 +30,10 @@ Not safe to publish:
 
 This repo is useful as a secondary platform architecture signal. It should not outrank the core WooCommerce infrastructure repos in the pinned profile.
 
+## Released warranty request form (2026-12-09)
+
+The Persian warranty request form now matches the app typography and groups contact and watch details for easier use on phones and desktops. The confirmation explains that the request enters review. Guests verified the live page at 320, 390 and 1280 pixels, and synthetic tests covered the three applicant roles.
+
 ## Released customer workflow (2026-11-24)
 
 Authorized staff can reuse existing contacts and update the current advisor while invoice attribution remains consistent. Focused backend and interactive browser checks pass, including customer boundaries, transaction rollback, late lookup responses and save feedback. The update is live. See the [release note](docs/releases/2026-11-17-customer-workflow.md).
