@@ -30,6 +30,10 @@ Not safe to publish:
 
 This repo is useful as a secondary platform architecture signal. It should not outrank the core WooCommerce infrastructure repos in the pinned profile.
 
+## Released accounting sales history intake (2026-12-09)
+
+Administrators can preview and confirm a Persian accounting workbook in a separate sales history ledger. The workflow preserves exact serial strings, distinguishes sales movements from returns, and supports replay without duplicate history. Warranty issuance remains independently verified.
+
 ## Released warranty request tracking (2026-12-09)
 
 Administrators can find submitted warranty requests by receipt or exact serial and check their review status in the app. The read-only workflow was tested on phone and desktop layouts with synthetic records. The deployed page requires administrator access, and the public request form remains available.
