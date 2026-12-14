@@ -30,6 +30,10 @@ Not safe to publish:
 
 This repo is useful as a secondary platform architecture signal. It should not outrank the core WooCommerce infrastructure repos in the pinned profile.
 
+## Brand-level invoicing (2026-12-14)
+
+Sales advisors can record a separate accounting reference for each brand in a mixed order. Staff can finish a colleague’s invoice without changing who owns the sale. Product tracking and warranty review show the reference for the matching item, and incomplete serial links are flagged for review.
+
 ## Released accounting store reconciliation (2026-12-09)
 
 Administrators can review suggested matches between accounting counterparties and app customers. Only explicitly approved stores currently assigned to an advisor can be included in that advisor's uploads. Returns awaiting evidence have a separate review view.

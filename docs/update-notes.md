@@ -1,5 +1,11 @@
 # Public Update Notes
 
+## 2026-12-14 — Brand-level invoicing and warranty review
+
+A single order can span several brand invoices. Staff can now save each reference independently while preserving one order total. This removes a manual handoff between advisors and helps reviewers find the correct reference for a serial number. Historic references without a known brand are left for explicit confirmation.
+
+Synthetic order tests covered independent updates, simultaneous edits and recovery from an interrupted save. Mobile and desktop checks covered the advisor, accounting and administrator workflows. A sample warranty request stayed pending through invoice changes.
+
 ## 2026-11-17 — Consultant order export source alignment
 
 The existing advisor order-export fix was already active on the app, but it had not reached the default source branch. The source now preserves workbook access for orders visible in the staff dashboard across future releases, while customer ownership checks remain in place. Nine isolated export scenarios passed, including workbook content and denied cross-account access. This update did not change the live app; a signed-in consultant download remains to be checked on a real order. No customer workbook is included here.
