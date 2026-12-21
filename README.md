@@ -58,7 +58,11 @@ The Persian warranty request form now matches the app typography and groups cont
 
 Authorized staff can reuse existing contacts and update the current advisor while invoice attribution remains consistent. Focused backend and interactive browser checks pass, including customer boundaries, transaction rollback, late lookup responses and save feedback. The update is live. See the [release note](docs/releases/2026-11-17-customer-workflow.md).
 
-## Latest Storefront Update (2026-11-12)
+## Storefront address selection (2026-12-21)
+
+Shoppers can see which province or city is highlighted when moving through the checkout lists. Both the billing address and a separate delivery address use the same high-contrast selection. Live keyboard checks covered all four lists on mobile and desktop under light and dark browser preferences. Changing the delivery city updated the shipping choices without submitting an order.
+
+## Storefront update (2026-11-12)
 
 JewelTime's homepage now moves directly from the company introduction to its ten-brand directory. The separate Tornado campaign block is gone; its image remains available inside the Tornado brand view. Official campaign visuals for Filippo Loreti, Jacques Philippe and Welder were refreshed, and the live product carousels select sharper responsive catalogue images. A mobile brand product-grid overflow found during publication was corrected. Live checks covered the homepage and changed brand pages at mobile and desktop widths, including image loading, displayed prices and carousel movement. No purchase, login or message was submitted.
 
