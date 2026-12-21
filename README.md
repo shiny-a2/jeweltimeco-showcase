@@ -30,6 +30,10 @@ Not safe to publish:
 
 This repo is useful as a secondary platform architecture signal. It should not outrank the core WooCommerce infrastructure repos in the pinned profile.
 
+## Exact item selection at checkout (2026-12-21)
+
+The reviewed checkout build shows the scanned unit’s status alongside the model total. If the selected unit becomes unavailable or the catalogue match changes, staff can review the choice before submitting the order. The update also protects the history of fulfilled items during order edits.
+
 ## Brand-level invoicing (2026-12-14)
 
 Sales advisors can record a separate accounting reference for each brand in a mixed order. Staff can finish a colleague’s invoice without changing who owns the sale. Product tracking and warranty review show the reference for the matching item, and incomplete serial links are flagged for review.
