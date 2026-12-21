@@ -1,5 +1,9 @@
 # Public Update Notes
 
+## 2026-12-21 — Channel comparison preview
+
+The review build compares current catalog prices and available stock with the last confirmed channel values. It separates uncertain matches so staff can review them before a sales update. Synthetic checks covered reserved items, duplicate matches and missing prices. The preview does not send changes to a storefront.
+
 ## 2026-12-14 — Brand-level invoicing and warranty review
 
 A single order can span several brand invoices. Staff can now save each reference independently while preserving one order total. This removes a manual handoff between advisors and helps reviewers find the correct reference for a serial number. Historic references without a known brand are left for explicit confirmation.
