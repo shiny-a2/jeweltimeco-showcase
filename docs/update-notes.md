@@ -1,5 +1,9 @@
 # Public Update Notes
 
+## 2026-12-21 — Duplicate checks in channel previews
+
+Staff can now review proposed updates offline. The preview flags duplicate model codes even when letter case differs, while keeping each seller account separate. Synthetic checks covered duplicate detection, account boundaries and the handling of identifiers. No storefront changes were sent during verification.
+
 ## 2026-12-21 — Channel comparison preview
 
 The review build compares current catalog prices and available stock with the last confirmed channel values. It separates uncertain matches so staff can review them before a sales update. Synthetic checks covered reserved items, duplicate matches and missing prices. The preview does not send changes to a storefront.
