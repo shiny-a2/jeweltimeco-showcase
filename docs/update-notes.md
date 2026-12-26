@@ -1,5 +1,11 @@
 # Public Update Notes
 
+## 2026-12-26 — Helping a partner connect its storefront
+
+Sales advisors can download a Persian integration guide directly from their dashboard. It walks a developer through a first request, a sample response and the steps for keeping a catalog consistent across pages. It also explains what to do when a price is missing or a refresh stops halfway.
+
+A partner with availability access can tell whether an item is in stock. Each item and unit appears once, even when several locations carry it. The feed keeps exact counts and location details private. Managers can limit a feed to available items or withhold availability altogether. Tests covered duplicate listings across pages, access boundaries and positive, zero and negative balances.
+
 ## 2026-12-26 — Checking a sale against the original invoice
 
 A manager can open a sales invoice, follow its lines to a product code and see the recorded serial when one exists. Returns remain separate. The report distinguishes documents with a posted sale from those without a confirmed posting. Earlier app orders stay intact.
