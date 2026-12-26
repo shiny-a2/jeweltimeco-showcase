@@ -1,5 +1,13 @@
 # Public Update Notes
 
+## 2026-12-26 — From a customer question to the original sale
+
+When a customer asks about a return, a manager can find the sale by name, open the invoice and follow a line to its recorded returns. The customer and document remain visible while the manager checks the item and its serial. The list shows the amount and date first. Internal identifiers sit under details.
+
+The dashboard groups everyday actions by role. Advisors can see their progress during a stock count. Managers can filter for available items missing a price, check when a price took effect and search by Persian calendar dates. The partner catalog keeps its existing privacy boundaries.
+
+Checks covered mobile and desktop layouts, both color schemes, date entry, calendar selection, linked documents, access restrictions and counting with sample products.
+
 ## 2026-12-26 — Helping a partner connect its storefront
 
 Sales advisors can download a Persian integration guide directly from their dashboard. It walks a developer through a first request, a sample response and the steps for keeping a catalog consistent across pages. It also explains what to do when a price is missing or a refresh stops halfway.
