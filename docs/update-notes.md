@@ -1,5 +1,13 @@
 # Public Update Notes
 
+## 2026-12-26 — Find a tool, a customer or an item
+
+Four shortcuts cover the most common tasks for each sales role. Staff can search in Persian for a tool, jump straight to a report or open the app statistics to compare products and brands. A date shortcut uses the Tehran calendar day even when the device is set to another time zone.
+
+A manager can now open a customer profile, expand a recent invoice and see which lines had returns. The profile separates incoming and outgoing cheques and keeps account activity alongside the documents. A product search opens one view of prices by unit, effective dates, stock by location and serials. The external catalog still shows availability without exposing quantities or locations.
+
+Mobile and desktop browser checks used sample records. Tests covered keyboard navigation, date changes, restricted access and the links between a sale and a return.
+
 ## 2026-12-26 — From a customer question to the original sale
 
 When a customer asks about a return, a manager can find the sale by name, open the invoice and follow a line to its recorded returns. The customer and document remain visible while the manager checks the item and its serial. The list shows the amount and date first. Internal identifiers sit under details.
