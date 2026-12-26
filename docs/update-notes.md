@@ -1,5 +1,13 @@
 # Public Update Notes
 
+## 2026-12-27 — Find a sale from a serial number
+
+Staff can look up a sale by customer, product, reference or serial number. The register keeps the date, buyer, amount and document status together. Date and status filters open on demand.
+
+Each invoice brings the items, prices and related returns into one view. A search within a long invoice helps staff locate a single watch while keeping the original invoice total visible. Separate buttons open the customer's history and the specific accounting entry. Returns without a reliable match stay available for review.
+
+Tests covered long invoices, mismatched customers and serials, restricted access and navigation on mobile and desktop in light and dark themes.
+
 ## 2026-12-27 — A simpler account for online and in-store customers
 
 Customers can see their ordering status, find purchases and open shared files in one place. The account screen shows the actions available to each customer. Signing in at checkout keeps orders tied to the buyer. Shared devices show a generic alert and open the signed-in inbox for details.
