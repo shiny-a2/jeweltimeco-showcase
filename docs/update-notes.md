@@ -1,12 +1,20 @@
 # Public Update Notes
 
+## 2026-12-26 — Checking a sale against the original invoice
+
+A manager can open a sales invoice, follow its lines to a product code and see the recorded serial when one exists. Returns remain separate. The report distinguishes documents with a posted sale from those without a confirmed posting. Earlier app orders stay intact.
+
+The stock view shows the date of a list price alongside the last recorded sale. When a list price is missing, staff can see the gap. A past sale cannot set the price offered to a partner.
+
+The reporting pages are live. Checks covered a signed delivery, opening each report and keeping financial records out of the advisor view. A repeat delivery within the same interval left the previous report intact. A suspended account also loses access on its next authenticated request.
+
 ## 2026-12-26 — Counting consignment stock and sharing a product catalog
 
 A sales advisor checking a display can choose a location, open a brand and work through the list one item at a time. An advisor can enlarge a product photo, check the reference and record the serial seen on the item. A single tap confirms the expected quantity. When the count differs, the advisor can enter the actual number or mark the item missing. A filter brings discrepancies back into view without changing the store’s stock records.
 
-The reporting preview also matches newly published products by order code. Duplicate codes stay open for review. Managers can give a partner a limited product feed and decide which locations, brands and fields it includes. Each recipient has a separate request allowance and expiry date.
+Each refresh checks newly published products for a unique order code. Duplicate codes stay open for review. Managers can give a partner a limited product feed and decide which locations, brands and fields it includes. Each recipient has a separate request allowance and expiry date.
 
-Local tests covered mobile and desktop counting, conflicting edits, product matching and access boundaries between recipients. Live reconciliation and rollout are pending.
+Local tests covered mobile and desktop counting, conflicting edits, product matching and access boundaries between recipients. The counting view is available to active advisors. Access to an external catalog still requires a manager to choose the products and issue a key.
 
 ## 2026-12-26 — Private access for office support
 
