@@ -1,5 +1,13 @@
 # Public Update Notes
 
+## 2026-12-27 — A simpler account for online and in-store customers
+
+Customers can see their ordering status, find purchases and open shared files in one place. The account screen shows the actions available to each customer. Signing in at checkout keeps orders tied to the buyer. Shared devices show a generic alert and open the signed-in inbox for details.
+
+For authorized staff, a customer record now shows the name once. Statements group lines by voucher and keep each line available for review. Staff can follow a cheque to its document and check a return against the original sale.
+
+We tested switching customer accounts, access to downloads, notification recipients and statement totals with synthetic records. Layout checks covered phone and desktop widths in light and dark themes.
+
 ## 2026-12-26 — Recognizable product names and quicker reporting
 
 Staff can look up an item by the name shoppers see on the website. A unique order-code match brings that name into stock counts, invoice lines and return reviews. If a match is uncertain, the original label stays in place. A name change leaves an existing count intact.
