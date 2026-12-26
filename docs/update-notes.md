@@ -8,6 +8,12 @@ The reporting preview also matches newly published products by order code. Dupli
 
 Local tests covered mobile and desktop counting, conflicting edits, product matching and access boundaries between recipients. Live reconciliation and rollout are pending.
 
+## 2026-12-26 — Private access for office support
+
+Support staff can reach an office desktop from approved devices without exposing a new public service. A Mac shortcut checks that it has reached the expected computer before opening the sign-in screen. It stops if the computer’s identity changes.
+
+Testing covered the private connection from one Mac and rejection of an unexpected certificate. A second Mac and an off-site sign-in still need an end-to-end check.
+
 ## 2026-12-21 — Duplicate checks in channel previews
 
 Staff can now review proposed updates offline. The preview flags duplicate model codes even when letter case differs, while keeping each seller account separate. Synthetic checks covered duplicate detection, account boundaries and the handling of identifiers. No storefront changes were sent during verification.
