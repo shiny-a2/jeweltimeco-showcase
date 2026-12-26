@@ -4,7 +4,7 @@
 
 Staff can look up an item by the name shoppers see on the website. A unique order-code match brings that name into stock counts, invoice lines and return reviews. If a match is uncertain, the original label stays in place. A name change leaves an existing count intact.
 
-The dashboard waits until a panel opens before requesting its details. Within reports, a tap on a button updates the current view without reloading the whole page. Each request still checks access. Stock counters can search within their assigned inventory as they type.
+The dashboard waits until a panel opens before requesting its details. For example, the file dialog fetches its list of recipients when opened and clears the selection on close. Within reports, a tap on a button updates the current view without reloading the whole page. Each request still checks access. Stock counters can search within their assigned inventory as they type.
 
 Browser checks covered mobile and desktop layouts, keyboard controls, report navigation and stock counting. Tests also covered ambiguous matches, restricted access and saved counts after a product rename.
 
