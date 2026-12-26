@@ -1,5 +1,13 @@
 # Public Update Notes
 
+## 2026-12-26 — Counting consignment stock and sharing a product catalog
+
+A sales advisor checking a display can choose a location, open a brand and work through the list one item at a time. An advisor can enlarge a product photo, check the reference and record the serial seen on the item. A single tap confirms the expected quantity. When the count differs, the advisor can enter the actual number or mark the item missing. A filter brings discrepancies back into view without changing the store’s stock records.
+
+The reporting preview also matches newly published products by order code. Duplicate codes stay open for review. Managers can give a partner a limited product feed and decide which locations, brands and fields it includes. Each recipient has a separate request allowance and expiry date.
+
+Local tests covered mobile and desktop counting, conflicting edits, product matching and access boundaries between recipients. Live reconciliation and rollout are pending.
+
 ## 2026-12-21 — Duplicate checks in channel previews
 
 Staff can now review proposed updates offline. The preview flags duplicate model codes even when letter case differs, while keeping each seller account separate. Synthetic checks covered duplicate detection, account boundaries and the handling of identifiers. No storefront changes were sent during verification.

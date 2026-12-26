@@ -4,6 +4,8 @@ Project Status: Public architecture overview
 
 This repository is a narrowed, public-safe architecture overview for a retail operations web app concept covering catalog browsing, assisted ordering, role-based dashboards, inventory handling, customer workflows, and internal operations.
 
+[Read the latest product updates](docs/update-notes.md)
+
 ## Public Scope
 
 The repository should explain the shape of the system without exposing implementation details that could affect a real business operation.
