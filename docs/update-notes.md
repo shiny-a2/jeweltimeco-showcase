@@ -1,5 +1,13 @@
 # Public Update Notes
 
+## 2026-12-27 — Warranty registration and review
+
+In a locally tested build, buyers can register a watch, confirm their phone number and check coverage dates. A sales advisor can find the request using a receipt or serial number. An administrator can also review the queue.
+
+The reviewer checks the sale and the product terms before activation. For older purchases, the review includes the physical warranty card. A final preview shows the coverage period and the dates the buyer will see.
+
+Tests used simulated messages and sample records. They covered mobile and desktop layouts in two themes, separation between buyers and two reviewers trying to activate the same watch at once.
+
 ## 2026-12-27 — Find a sale from a serial number
 
 Staff can look up a sale by customer, product, reference or serial number. The register keeps the date, buyer, amount and document status together. Date and status filters open on demand.
