@@ -1,5 +1,13 @@
 # Public Update Notes
 
+## 2026-12-26 — Recognizable product names and quicker reporting
+
+Staff can look up an item by the name shoppers see on the website. A unique order-code match brings that name into stock counts, invoice lines and return reviews. If a match is uncertain, the original label stays in place. A name change leaves an existing count intact.
+
+The dashboard waits until a panel opens before requesting its details. Within reports, a tap on a button updates the current view without reloading the whole page. Each request still checks access. Stock counters can search within their assigned inventory as they type.
+
+Browser checks covered mobile and desktop layouts, keyboard controls, report navigation and stock counting. Tests also covered ambiguous matches, restricted access and saved counts after a product rename.
+
 ## 2026-12-26 — Find a tool, a customer or an item
 
 Four shortcuts cover the most common tasks for each sales role. Staff can search in Persian for a tool, jump straight to a report or open the app statistics to compare products and brands. A date shortcut uses the Tehran calendar day even when the device is set to another time zone.
