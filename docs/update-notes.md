@@ -1,5 +1,13 @@
 # Public Update Notes
 
+## 2026-12-27 — Previewing a partner catalog and following up on documents
+
+Managers can now see a sample of the products a partner will receive before granting access. They choose the brands, locations and fields, then review the request limits and expiry date. A partner can see whether an item is available. Stock counts, serial numbers and location names stay private.
+
+The inbox groups messages by topic and counts only unread items. Authorized managers can open a cheque reminder to see the records for that date. Incoming and outgoing cheques have separate views, with totals by currency. The reminder prompts a status check and makes no assumption about settlement.
+
+We tested access limits, revocation, unread counts and repeat reminders with sample records. We checked the interface on mobile and desktop in light and dark modes. On the live site we verified the catalog preview without issuing a key, rendered the document views and confirmed that protected pages rejected unauthenticated requests.
+
 ## 2026-12-27 — From catalog availability to a confirmed sale
 
 A customer checking a watch now sees the same availability in search, the brand catalog and the product page. When the source cannot confirm a match, the catalog shows an unknown status. Only authorized staff see unit and serial counts. Managers can check when the shelf valuation was calculated and which products lack a price.
