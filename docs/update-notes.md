@@ -1,5 +1,13 @@
 # Public Update Notes
 
+## 2026-12-27 — Following a watch from distribution to warranty
+
+A shop that received a watch for distribution may be different from the retailer on the buyer’s receipt. Reviewers can now see which source supplied each name. A dated history brings together the available watch records, registration, phone confirmation and review outcome. Missing seller details stay unconfirmed.
+
+Buyers can browse the brand directory and read the warranty guide before opening an account. Each guide starts with a short preview and expands in place. A pearl and champagne palette complements the dark navy theme.
+
+We checked the public pages on phones and desktops in both themes. Tests with sample records covered store assignments, mismatched serial numbers, canceled orders, returns and separation between customer and staff views.
+
 ## 2026-12-27 — A clearer start for watch buyers
 
 The home screen puts the catalog, warranty and account within one tap. Navy surfaces and gold accents carry through the customer and staff views. The dial turns around the stationary logo once a minute. Tap or use the keyboard to pause it. The dial stays still when the device requests reduced motion.
