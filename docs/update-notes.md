@@ -1,5 +1,15 @@
 # Public Update Notes
 
+## 2026-12-27 — From catalog availability to a confirmed sale
+
+A customer checking a watch now sees the same availability in search, the brand catalog and the product page. When the source cannot confirm a match, the catalog shows an unknown status. Only authorized staff see unit and serial counts. Managers can check when the shelf valuation was calculated and which products lack a price.
+
+During stock counts, locations with available watches come first. Boxes and bags have their own icon and section, separate from watch brands.
+
+The sales dashboard opens posted invoices. A typed invoice number stays provisional until the buyer, items and serials agree. Authorized reviewers can confirm a customer relationship without changing an order. Conflicting serials remain open for review.
+
+We tested duplicate submissions, conflicting assignments and transaction rollback with sample records. On the live site we checked guest access, catalog results and the compact home page footer on mobile and desktop in both themes.
+
 ## 2026-12-27 — Following a watch from distribution to warranty
 
 A shop that received a watch for distribution may be different from the retailer on the buyer’s receipt. Reviewers can now see which source supplied each name. A dated history brings together the available watch records, registration, phone confirmation and review outcome. Missing seller details stay unconfirmed.
