@@ -1,8 +1,14 @@
 # Public Update Notes
 
+## 2026-12-27 — A clearer start for watch buyers
+
+The home screen puts the catalog, warranty and account within one tap. Navy surfaces and gold accents carry through the customer and staff views. The dial turns around the stationary logo once a minute. Tap or use the keyboard to pause it. The dial stays still when the device requests reduced motion.
+
+The release includes warranty registration and tracking. We checked both forms on the live site and tested the home screen in light and dark themes at phone and desktop widths. The checks included pausing, resuming and reduced motion. Verification codes and the full approval workflow were tested with simulated messages and sample records.
+
 ## 2026-12-27 — Warranty registration and review
 
-In a locally tested build, buyers can register a watch, confirm their phone number and check coverage dates. A sales advisor can find the request using a receipt or serial number. An administrator can also review the queue.
+Buyers can register a watch, confirm their phone number and check coverage dates. A sales advisor can find the request using a receipt or serial number. An administrator can also review the queue.
 
 The reviewer checks the sale and the product terms before activation. For older purchases, the review includes the physical warranty card. A final preview shows the coverage period and the dates the buyer will see.
 
