@@ -4,6 +4,8 @@
 
 A seller marked some items in stock even when the quantity was zero. The proposed update compares the full catalog with the seller’s in-stock list, checks the quantity and holds inconsistent listings for review. A read-only comparison confirmed the difference on live data. Tests covered duplicate identifiers, changed prices, reservation conflicts and a missing response. The check did not publish changes to either sales channel.
 
+We also packaged a reversible update for the office reporting tool. A simulated installation verified that the update stops when a report is running, preserves existing settings and restores the previous version on rollback. Installation on the office host and end-to-end verification remain pending.
+
 ## 2026-12-28 — Checking marketplace listings before publication
 
 The proposed update checks each listing against the approved stock and price source. It keeps uncertain matches out of the update and lets staff distinguish a pending request from a change confirmed by the seller. A price check on an unavailable item leaves the listing unavailable.
