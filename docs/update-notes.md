@@ -6,7 +6,9 @@ The proposed update checks each listing against the approved stock and price sou
 
 The review also checks both sales channels before assigning a unit. A missing reservation record or a pending order holds the listing for review.
 
-We tested duplicate requests, reservations, currency conversion and delayed confirmations with sample data and simulated seller responses. We also checked the review screen on phones and desktops in both themes. Live seller verification is still pending.
+We tested duplicate requests, reservations, currency conversion and delayed confirmations with sample data and simulated seller responses. We also checked the review screen on phones and desktops in both themes. The updated receiver accepted an existing report during the rollout. A read-only check on the server confirmed that incomplete stock evidence kept both channels on hold.
+
+The proposed price workflow can update a disabled listing after a confirmed trial while keeping the item unavailable. Tests with simulated sellers also covered missing reservation details and orders placed during an update. Automatic publication still awaits a live trial and confirmation from each seller.
 
 ## 2026-12-28 — Finding a sale across the team
 
