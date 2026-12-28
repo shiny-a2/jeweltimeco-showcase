@@ -1,5 +1,9 @@
 # Public Update Notes
 
+## 2026-12-29 — Guided office installation
+
+The installer checks which computer is running it before making changes. On the management desktop it opens the sign-in prompt for the accounting computer. On the intended host it checks the installed version and the time until the next report. A simulated installation covered the wrong host, repeat attempts and rollback. Office installation and live seller updates remain pending.
+
 ## 2026-12-29 — Separating a past receipt from current availability
 
 A seller can accept an update and then sell the item. The proposed import checks how recently the seller observed the listing and whether reservations or pending orders affect it. An interrupted refresh blocks publication until a fresh, valid report arrives. Local tests covered conflicting reports, incomplete input and simultaneous reads. Live receipt checks confirmed past submissions. Connecting the current seller feed and testing a live update are still pending.
