@@ -1,5 +1,9 @@
 # Public Update Notes
 
+## 2026-12-29 — Separating a past receipt from current availability
+
+A seller can accept an update and then sell the item. The proposed import checks how recently the seller observed the listing and whether reservations or pending orders affect it. An interrupted refresh blocks publication until a fresh, valid report arrives. Local tests covered conflicting reports, incomplete input and simultaneous reads. Live receipt checks confirmed past submissions. Connecting the current seller feed and testing a live update are still pending.
+
 ## 2026-12-29 — Checking availability against the seller’s own list
 
 A seller marked some items in stock even when the quantity was zero. The proposed update compares the full catalog with the seller’s in-stock list, checks the quantity and holds inconsistent listings for review. A read-only comparison confirmed the difference on live data. Tests covered duplicate identifiers, changed prices, reservation conflicts and a missing response. The check did not publish changes to either sales channel.
