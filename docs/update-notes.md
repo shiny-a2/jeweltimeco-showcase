@@ -1,5 +1,11 @@
 # Public Update Notes
 
+## 2026-12-28 — Checking marketplace listings before publication
+
+The proposed update checks each listing against the approved stock and price source. It keeps uncertain matches out of the update and lets staff distinguish a pending request from a change confirmed by the seller. A price check on an unavailable item leaves the listing unavailable.
+
+We tested duplicate requests, reservations, currency conversion and delayed confirmations with sample data and simulated seller responses. We also checked the review screen on phones and desktops in both themes. Live seller verification is still pending.
+
 ## 2026-12-28 — Finding a sale across the team
 
 Sales advisors can switch between one colleague and the whole team. Searching for an advisor narrows the choices. Selecting everyone clears the search and keeps the selected dates. Advisors can review a colleague’s sale, while editing and downloads stay with the assigned advisor and authorized managers.
