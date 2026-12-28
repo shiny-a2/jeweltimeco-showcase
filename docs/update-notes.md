@@ -1,5 +1,19 @@
 # Public Update Notes
 
+## 2026-12-28 — Finding a sale across the team
+
+Sales advisors can switch between one colleague and the whole team. Searching for an advisor narrows the choices. Selecting everyone clears the search and keeps the selected dates. Advisors can review a colleague’s sale, while editing and downloads stay with the assigned advisor and authorized managers.
+
+The notification center lets people register the current browser again and check when it last displayed an alert. Reports distinguish historical prices from current prices and explain when the customer report contains no outgoing cheques.
+
+We tested the filters and access rules with sample orders, including held and archived records. We checked both themes on mobile and desktop and simulated a registration failure and retry. The browser test did not send a live notification.
+
+### Backup progress on slower connections
+
+A busy server can now wait for capacity before starting a backup. If a transfer loses its confirmation, the server checks the existing archive before offering it again. This avoids rebuilding a large file after a brief interruption.
+
+Tests with sample archives covered dropped connections, an unavailable drive, mismatched files and retention of earlier complete copies. The updated receiver still needs installation and an end-to-end check on the destination device.
+
 ## 2026-12-27 — Previewing a partner catalog and following up on documents
 
 Managers can now see a sample of the products a partner will receive before granting access. They choose the brands, locations and fields, then review the request limits and expiry date. A partner can see whether an item is available. Stock counts, serial numbers and location names stay private.
