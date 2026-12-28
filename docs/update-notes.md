@@ -4,6 +4,8 @@
 
 The proposed update checks each listing against the approved stock and price source. It keeps uncertain matches out of the update and lets staff distinguish a pending request from a change confirmed by the seller. A price check on an unavailable item leaves the listing unavailable.
 
+The review also checks both sales channels before assigning a unit. A missing reservation record or a pending order holds the listing for review.
+
 We tested duplicate requests, reservations, currency conversion and delayed confirmations with sample data and simulated seller responses. We also checked the review screen on phones and desktops in both themes. Live seller verification is still pending.
 
 ## 2026-12-28 — Finding a sale across the team
