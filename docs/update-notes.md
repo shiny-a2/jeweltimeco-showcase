@@ -1,5 +1,9 @@
 # Public Update Notes
 
+## 2026-12-29 — Following up on an unconfirmed price update
+
+The price workflow now records the response category and checks a fresh report before a reviewed retry. It only repeats the same absolute prices on listings that are still disabled. Tests covered changed prices, duplicate requests and missing acknowledgements. A live provider rejection left the affected queue on hold. The seller catalog still showed the previous prices.
+
 ## 2026-12-29 — Correcting an empty listing without changing its price
 
 A seller catalog can label an item as available even when the quantity is zero and it is absent from the in-stock list. Staff can now correct that label after checking both views and open sales. The change leaves prices, quantities and order reservations untouched.
