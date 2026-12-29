@@ -1,5 +1,11 @@
 # Public Update Notes
 
+## 2026-12-29 — Reviewing similar watch references before choosing a model
+
+A local prototype lets Persian-speaking staff review a suggested search, compare similar model references and keep an editable note. Staff choose a match before a reference enters the note. This helps keep a nearby model number from becoming an accidental selection. Typing remains available throughout.
+
+Browser checks used simulated transcripts and a sample catalog at three screen widths. They covered cancellation, look-alike codes and a return to typing. The prototype cannot place an order. Live speech recognition and rollout remain pending.
+
 ## 2026-12-29 — Tracing inventory differences
 
 A new read-only comparison shows when a seller upload replaced stock with zero after an earlier update. It compares current listings with historical files and reports totals without exposing customer records or changing the shop. Tests covered invalid quantities, duplicate identifiers, currency conversion and missing prices. The comparison also ran against seller exports. It leaves reservation status unknown when the export omits it. Automatic publishing remains pending.
