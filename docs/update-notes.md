@@ -1,5 +1,9 @@
 # Public Update Notes
 
+## 2026-12-30 — Matching products across sales channels
+
+Two listings can look different yet share the same product code after spacing and punctuation are standardized. The update checks for that conflict before sharing inventory and again when confirming the seller response. Tests covered duplicate references, unconfirmed allocations and unavailable seller data. Operators can now distinguish an unreadable catalog from a successful check that found a mismatch. Automatic publishing still requires confirmation from both channels.
+
 ## 2026-12-29 — Checking delayed price changes
 
 When a seller does not confirm a price change, a later check can compare the entire request with a fresh source report and the seller catalog. If every disabled listing matches, a second read verifies the result. The check sends no updates. In tests, a new reservation, a changed product reference or a partial result kept the request on hold. The live batch still shows the previous prices.
