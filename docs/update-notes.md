@@ -1,5 +1,11 @@
 # Public Update Notes
 
+## 2026-12-29 — Checking marketplace updates against seller records
+
+Staff can now distinguish the time of an inventory report from the last seller confirmation. The panel explains when an update is on hold. A shared spreadsheet can no longer override availability across stores.
+
+The office reporting update is installed. We tested duplicate references, reserved units, incomplete reports, stale prices and delayed receipts with sample data. We also checked the panel on mobile and desktop in both themes and verified that the live service rejects guest requests. The release keeps automatic sales channel updates off until each destination passes its own checks.
+
 ## 2026-12-29 — Finding a watch by location
 
 Sales advisers can open a product’s stock count to see where units are available. Selecting a location loads its serials. If stock changes between those steps, the app asks for a refresh so the two views stay consistent. Customers still see availability without internal counts or serials.
