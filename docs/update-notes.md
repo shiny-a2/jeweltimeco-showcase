@@ -1,5 +1,11 @@
 # Public Update Notes
 
+## 2026-12-29 — Finding a watch by location
+
+Sales advisers can open a product’s stock count to see where units are available. Selecting a location loads its serials. If stock changes between those steps, the app asks for a refresh so the two views stay consistent. Customers still see availability without internal counts or serials.
+
+We tested the catalog, search and product views in both themes at four screen widths using sample data. Access tests covered inactive accounts, restricted locations and stale reports. Live rollout is pending.
+
 ## 2026-12-29 — Tracing inventory differences
 
 A new read-only comparison shows when a seller upload replaced stock with zero after an earlier update. It compares current listings with historical files and reports totals without exposing customer records or changing the shop. Tests covered invalid quantities, duplicate identifiers, currency conversion and missing prices. The comparison also ran against seller exports. It leaves reservation status unknown when the export omits it. Automatic publishing remains pending.
