@@ -1,5 +1,11 @@
 # Public Update Notes
 
+## 2026-12-29 — Keeping the sales record and the seller listing in sync
+
+The price check now recognizes items already sold when reviewing older reservations. It also keeps the last inventory receipt separate from the seller’s current listing. Staff can review a discrepancy without rewriting the original record.
+
+We tested returns, conflicting serials and reservations arriving during an update. The next scheduled price batch passed an independent check in the seller catalog. Availability stayed unchanged. Inventory publishing remains on hold.
+
 ## 2026-12-29 — Price updates for items already on sale
 
 The service now checks a reviewed group of active and unavailable products every half hour. It updates the price alone and checks the seller’s catalog again. If a sale changes availability or a reservation cannot be matched, the affected listing waits for review.
