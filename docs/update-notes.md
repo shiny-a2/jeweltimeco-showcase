@@ -4,7 +4,7 @@
 
 Staff can now distinguish the time of an inventory report from the last seller confirmation. The panel explains when an update is on hold. A shared spreadsheet can no longer override availability across stores.
 
-The office reporting update is installed. We tested duplicate references, reserved units, incomplete reports, stale prices and delayed receipts with sample data. We also checked the panel on mobile and desktop in both themes and verified that the live service rejects guest requests. The release keeps automatic sales channel updates off until each destination passes its own checks.
+The office reporting update is installed. We tested duplicate references, reserved units, incomplete reports, stale prices and delayed receipts with sample data. We also checked the panel on mobile and desktop in both themes and verified that the live service rejects guest requests. Two consecutive reports arrived half an hour apart. A price trial and the next scheduled update each changed one unavailable item. We read both listings back from the seller and confirmed the new prices and unchanged availability. Automatic price checks cover only those two listings. Inventory publishing remains on hold.
 
 ## 2026-12-29 — Finding a watch by location
 
