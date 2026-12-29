@@ -4,7 +4,13 @@
 
 Sales advisers can open a product’s stock count to see where units are available. Selecting a location loads its serials. If stock changes between those steps, the app asks for a refresh so the two views stay consistent. Customers still see availability without internal counts or serials.
 
-We tested the catalog, search and product views in both themes at four screen widths using sample data. Access tests covered inactive accounts, restricted locations and stale reports. Live rollout is pending.
+We tested the catalog, search and product views in both themes at four screen widths using sample data. Access tests covered inactive accounts, restricted locations and stale reports. The release is live. We verified delivery of the updated interface and confirmed that the live service denies guest access to location details.
+
+## 2026-12-29 — Reviewing similar watch references before choosing a model
+
+A local prototype lets Persian-speaking staff review a suggested search, compare similar model references and keep an editable note. Staff choose a match before a reference enters the note. This helps keep a nearby model number from becoming an accidental selection. Typing remains available throughout.
+
+Browser checks used simulated transcripts and a sample catalog at three screen widths. They covered cancellation, look-alike codes and a return to typing. The prototype cannot place an order. Live speech recognition and rollout remain pending.
 
 ## 2026-12-29 — Tracing inventory differences
 
