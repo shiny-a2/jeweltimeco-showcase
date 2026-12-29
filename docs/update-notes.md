@@ -1,5 +1,9 @@
 # Public Update Notes
 
+## 2026-12-29 — Tracing inventory differences
+
+A new read-only comparison shows when a seller upload replaced stock with zero after an earlier update. It compares current listings with historical files and reports totals without exposing customer records or changing the shop. Tests covered invalid quantities, duplicate identifiers, currency conversion and missing prices. The comparison also ran against seller exports. It leaves reservation status unknown when the export omits it. Automatic publishing remains pending.
+
 ## 2026-12-29 — Guided office installation
 
 The installer checks which computer is running it before making changes. On the management desktop it opens the sign-in prompt for the accounting computer. On the intended host it checks the installed version and the time until the next report. A simulated installation covered the wrong host, repeat attempts and rollback. Office installation and live seller updates remain pending.
