@@ -1,10 +1,16 @@
 # Public Update Notes
 
+## 2026-12-29 — Updating prices while listings stay off sale
+
+The store can prepare a new price for an unavailable item without putting it back on sale. Every half hour, the service checks reviewed listings against current prices and the seller’s records. If a reservation appears or the seller’s stock views disagree, the listing waits for review.
+
+We tested mismatched identifiers, missing balances and a reservation arriving during an update. The first scheduled batch passed a second check against the live catalog. All submitted prices matched and availability stayed unchanged. Automatic stock updates remain on hold.
+
 ## 2026-12-29 — Checking marketplace updates against seller records
 
 Staff can now distinguish the time of an inventory report from the last seller confirmation. The panel explains when an update is on hold. A shared spreadsheet can no longer override availability across stores.
 
-The office reporting update is installed. We tested duplicate references, reserved units, incomplete reports, stale prices and delayed receipts with sample data. We also checked the panel on mobile and desktop in both themes and verified that the live service rejects guest requests. Two consecutive reports arrived half an hour apart. A price trial and the next scheduled update each changed one unavailable item. We read both listings back from the seller and confirmed the new prices and unchanged availability. Automatic price checks cover only those two listings. Inventory publishing remains on hold.
+The office reporting update is installed. We tested duplicate references, reserved units, incomplete reports, stale prices and delayed receipts with sample data. We also checked the panel on mobile and desktop in both themes and verified that the live service rejects guest requests. Two consecutive reports arrived half an hour apart. A price trial and the next scheduled update each changed one unavailable item. We read both listings back from the seller and confirmed the new prices and unchanged availability. The first release covered those two listings. Inventory publishing remains on hold.
 
 ## 2026-12-29 — Finding a watch by location
 
