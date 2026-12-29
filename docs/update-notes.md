@@ -1,5 +1,11 @@
 # Public Update Notes
 
+## 2026-12-29 — Price updates for items already on sale
+
+The service now checks a reviewed group of active and unavailable products every half hour. It updates the price alone and checks the seller’s catalog again. If a sale changes availability or a reservation cannot be matched, the affected listing waits for review.
+
+We verified a single active listing and the next scheduled batch against the live seller catalog. Every submitted price matched. Availability stayed unchanged. Automatic inventory publishing remains on hold.
+
 ## 2026-12-29 — Updating prices while listings stay off sale
 
 The store can prepare a new price for an unavailable item without putting it back on sale. Every half hour, the service checks reviewed listings against current prices and the seller’s records. If a reservation appears or the seller’s stock views disagree, the listing waits for review.
