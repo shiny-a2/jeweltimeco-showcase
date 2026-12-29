@@ -1,5 +1,11 @@
 # Public Update Notes
 
+## 2026-12-29 — Correcting an empty listing without changing its price
+
+A seller catalog can label an item as available even when the quantity is zero and it is absent from the in-stock list. Staff can now correct that label after checking both views and open sales. The change leaves prices, quantities and order reservations untouched.
+
+A live single-item check and the follow-up batch both passed independent readback. We also tested a reservation arriving before confirmation, conflicting identifiers and duplicate submissions. Automatic stock publishing remains on hold.
+
 ## 2026-12-29 — Keeping the sales record and the seller listing in sync
 
 The price check now recognizes items already sold when reviewing older reservations. It also keeps the last inventory receipt separate from the seller’s current listing. Staff can review a discrepancy without rewriting the original record.
