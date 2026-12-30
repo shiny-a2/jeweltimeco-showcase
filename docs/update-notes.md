@@ -1,5 +1,11 @@
 # Public Update Notes
 
+## 2026-12-30 — Counting and replenishing branch displays
+
+Teams can filter a display by positive or zero stock and see the model, codes and count result together. A separate action lets managers request an available item from the company warehouse without changing the branch count. They can edit quantities and serial choices from the cart. Removing an exact serial reduces the requested quantity, and reviewing a previous request for the same branch and brand keeps the selection.
+
+Browser tests covered search, keyboard entry, archive downloads, cart edits and request tracking with sample records in both themes on mobile and desktop. The deployed client files matched the release. No stock or sales records were created for the tests.
+
 ## 2026-12-30 — Order alerts and catalog checks
 
 Managers can now see when the app last checked orders and when the management bot last connected. The panel separates price differences against the accounting report from availability differences against the last recorded seller state. A discrepancy alone never changes a listing.
