@@ -1,5 +1,11 @@
 # Public Update Notes
 
+## 2026-12-30 — Checking availability before changing a listing
+
+Managers can now see when a seller lists a product that has no recorded warehouse balance. The report separates a confirmed zero at every location from missing rows and uncertain product matches. It also highlights listings that carry an availability label despite having zero units.
+
+A local comparison checks product references alongside barcodes before counting price discrepancies. Tests covered missing balances, conflicting identifiers and duplicate submissions. We checked the dashboard at phone and desktop widths in both themes. The report itself makes no changes to listings.
+
 ## 2026-12-30 — Finding items without a store listing
 
 Staff can find unlinked items in a branch count when the accounting name and item code identify the same brand. Parts, batteries and display supplies have separate groups. A count label grants no sales or partner access.
