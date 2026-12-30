@@ -1,5 +1,11 @@
 # Public Update Notes
 
+## 2026-12-30 — Checking a rejected price update
+
+A product can leave the next update list while staff are still checking an earlier request. The dashboard now compares the original list with the latest seller catalog and shows how many prices stayed the same, changed to the requested amount or still need review. It also separates stock count differences from conflicting availability labels.
+
+We tested independent failures of the order and catalog feeds, reviewed the dashboard on mobile and desktop in both themes, and checked the deployed report against a fresh seller read. The report does not retry rejected requests or enable automatic publishing.
+
 ## 2026-12-30 — Keeping daily reports on Tehran time
 
 A saved “Today” filter could still show yesterday’s orders the next morning. Dashboard shortcuts now move with the local business day, even on a device in another time zone. Staff can keep a custom historical range, refresh a report and see when the server returned it.
