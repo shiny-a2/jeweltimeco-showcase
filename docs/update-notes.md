@@ -1,5 +1,11 @@
 # Public Update Notes
 
+## 2026-12-30 — Branch display counts and replenishment
+
+A manager reviewing a branch can now download the count for a chosen day and brand. One worksheet keeps every model, including those counted at zero. A second shows which serials the team checked. Saving a correction leaves the earlier version available.
+
+Managers can also review models missing from a display that may be available centrally. These suggestions stay outside the count. Live requests remain disabled until the office can supply verified dispatch and receiving records. Tests in an isolated environment covered competing serials, partial deliveries, cancellation and a request fulfilled by multiple documents. We also checked downloads and interactions on phone and desktop layouts in light and dark modes.
+
 ## 2026-12-30 — Matching products across sales channels
 
 Two listings can look different yet share the same product code after spacing and punctuation are standardized. The update checks for that conflict before sharing inventory and again when confirming the seller response. Tests covered duplicate references, unconfirmed allocations and unavailable seller data. Operators can now distinguish an unreadable catalog from a successful check that found a mismatch. Automatic publishing still requires confirmation from both channels.
