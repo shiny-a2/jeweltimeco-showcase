@@ -1,5 +1,11 @@
 # Public Update Notes
 
+## 2026-12-30 — Keeping daily reports on Tehran time
+
+A saved “Today” filter could still show yesterday’s orders the next morning. Dashboard shortcuts now move with the local business day, even on a device in another time zone. Staff can keep a custom historical range, refresh a report and see when the server returned it.
+
+Order lists and daily totals now use the same midnight boundary. Tests covered orders on either side of midnight, the Persian new year, leap dates and recovery after a failed refresh. We checked three staff roles on phone and desktop layouts in both themes.
+
 ## 2026-12-30 — Checking availability before changing a listing
 
 Managers can now see when a seller lists a product that has no recorded warehouse balance. The report separates a confirmed zero at every location from missing rows and uncertain product matches. It also highlights listings that carry an availability label despite having zero units.
