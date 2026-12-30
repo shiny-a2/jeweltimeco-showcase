@@ -1,5 +1,11 @@
 # Public Update Notes
 
+## 2026-12-30 — Order alerts and catalog checks
+
+Managers can now see when the app last checked orders and when the management bot last connected. The panel separates price differences against the accounting report from availability differences against the last recorded seller state. A discrepancy alone never changes a listing.
+
+The order receiver discards customer details. Repeated events share one notification, and a cancellation can withdraw an unsent notice. Automated checks covered duplicate events, failed delivery, an unexpected recipient and the interface on mobile and desktop. The live connection was checked without posting a test message. End-to-end delivery still needs a real order.
+
 ## 2026-12-30 — Ordering missing display models
 
 Managers can now add eligible models to a branch cart directly from rows with zero stock. They can choose a particular serial or let the app assign an available unit. Before submitting, they can check the destination, quantities and serial choices together.
