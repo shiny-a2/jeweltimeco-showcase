@@ -1,5 +1,11 @@
 # Public Update Notes
 
+## 2026-12-31 — Separating duplicate product listings
+
+A seller can list a watch twice, once under the ordering code and once under its model reference. The local price review now recognises a matching inactive reference listing without counting it as another watch. Conflicting models, prices and active duplicates still need review.
+
+The app also recognises a rejected request on its first attempt and blocks manual replay. Tests covered conflicting barcodes, discounts, provider errors and the status panel on mobile and desktop. Automatic price and stock publishing remain on hold.
+
 ## 2026-12-30 — Checking a rejected price update
 
 A product can leave the next update list while staff are still checking an earlier request. The dashboard now compares the original list with the latest seller catalog and shows how many prices stayed the same, changed to the requested amount or still need review. It also separates stock count differences from conflicting availability labels.
