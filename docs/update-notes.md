@@ -1,10 +1,18 @@
 # Public Update Notes
 
+## 2026-12-30 — Ordering missing display models
+
+Managers can now add eligible models to a branch cart directly from rows with zero stock. They can choose a particular serial or let the app assign an available unit. Before submitting, they can check the destination, quantities and serial choices together.
+
+The branch count stays intact. The app links dispatch and receiving documents to individual units only after matching the same transfer in two successive reports. We verified that the deployed app receives paired records. Tests with simulated requests covered multiple documents, duplicate serials, branch mismatches and both themes on mobile and desktop. No live transfer was created for testing.
+
+The order monitor can also check a seller list when the reported page count is missing. Tests covered duplicate events and ambiguous delivery results. The live check reads orders only. Group messages and automatic catalog publication have separate release checks.
+
 ## 2026-12-30 — Branch display counts and replenishment
 
 A manager reviewing a branch can now download the count for a chosen day and brand. One worksheet keeps every model, including those counted at zero. A second shows which serials the team checked. Saving a correction leaves the earlier version available.
 
-Managers can also review models missing from a display that may be available centrally. These suggestions stay outside the count. Live requests remain disabled until the office can supply verified dispatch and receiving records. Tests in an isolated environment covered competing serials, partial deliveries, cancellation and a request fulfilled by multiple documents. We also checked downloads and interactions on phone and desktop layouts in light and dark modes.
+Managers can also review models missing from a display that may be available centrally. These suggestions stay outside the count. The initial release kept requests disabled while the team checked dispatch and receiving records. Tests in an isolated environment covered competing serials, partial deliveries, cancellation and a request fulfilled by multiple documents. We also checked downloads and interactions on phone and desktop layouts in light and dark modes.
 
 ## 2026-12-30 — Matching products across sales channels
 
