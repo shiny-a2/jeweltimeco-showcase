@@ -1,5 +1,11 @@
 # Public Update Notes
 
+## 2026-12-30 — Channel status for managers
+
+The panel now separates the accounting report, the seller comparison and the last submission. Managers can see when the seller catalog is unavailable and when a prior request still needs confirmation. One listing with both a price and an availability difference contributes once to the total.
+
+Tests covered duplicate counting, historical receipts, missing readback and failed refreshes in the submission flow. The layout was checked in both themes on mobile and desktop. A live comparison matched the saved report. No seller changes were submitted during verification.
+
 ## 2026-12-30 — Counting and replenishing branch displays
 
 Teams can filter a display by positive or zero stock and see the model, codes and count result together. A separate action lets managers request an available item from the company warehouse without changing the branch count. They can edit quantities and serial choices from the cart. Removing an exact serial reduces the requested quantity, and reviewing a previous request for the same branch and brand keeps the selection.
