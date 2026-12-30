@@ -1,5 +1,11 @@
 # Public Update Notes
 
+## 2026-12-30 — Finding items without a store listing
+
+Staff can find unlinked items in a branch count when the accounting name and item code identify the same brand. Parts, batteries and display supplies have separate groups. A count label grants no sales or partner access.
+
+Browser checks covered brand searches and zero-stock filters in both themes on mobile and desktop. The live comparison preserved quantities, serials and count identities. The update left archived reports intact.
+
 ## 2026-12-30 — Channel status for managers
 
 The panel now separates the accounting report, the seller comparison and the last submission. Managers can see when the seller catalog is unavailable and when a prior request still needs confirmation. One listing with both a price and an availability difference contributes once to the total.
