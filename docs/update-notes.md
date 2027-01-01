@@ -1,5 +1,9 @@
 # Public Update Notes
 
+## 2027-01-01 — Checking the path for order alerts
+
+The messaging service was reachable, but the worker timed out when it checked for new orders. We tested an existing route to the same queue and matched a signed request to the application log. Tests also confirmed that the worker stops after a timeout or redirect. Delivery to recipients still needs confirmation from a real order.
+
 ## 2027-01-01 — Checking a rejected price against today's list
 
 When a seller rejects a price change, the dashboard now compares the requested amount with both the current accounting price and the price still shown by the seller. Managers can see when the order relay last checked the queue. A separate catalog review identifies barcodes that point to another model or already belong to another listing.
