@@ -1,5 +1,11 @@
 # Public Update Notes
 
+## 2027-01-01 — Checking a rejected price against today's list
+
+When a seller rejects a price change, the dashboard now compares the requested amount with both the current accounting price and the price still shown by the seller. Managers can see when the order relay last checked the queue. A separate catalog review identifies barcodes that point to another model or already belong to another listing.
+
+We tested conflicting references in sample exports, checked the dashboard on mobile and desktop in both themes, and verified the comparison against live seller data. No seller updates were sent.
+
 ## 2027-01-01 — Reviewing multiple offers for one watch
 
 Managers can now see when several listings for one model show stock. The report separates offers confirmed by two seller views from rows with conflicting evidence. This helps staff investigate a possible double listing before changing availability. A separate price review can flag possible matches without assigning stock or altering the catalog.
