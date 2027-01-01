@@ -1,5 +1,11 @@
 # Public Update Notes
 
+## 2027-01-01 — Reviewing multiple offers for one watch
+
+Managers can now see when several listings for one model show stock. The report separates offers confirmed by two seller views from rows with conflicting evidence. This helps staff investigate a possible double listing before changing availability. A separate price review can flag possible matches without assigning stock or altering the catalog.
+
+We checked the report on mobile and desktop in both themes and compared the deployed totals with live seller data. Automatic updates remain on hold while the rejected prices and missing seller data are investigated.
+
 ## 2026-12-31 — Separating duplicate product listings
 
 A seller can list a watch twice, once under the ordering code and once under its model reference. The local price review now recognises a matching inactive reference listing without counting it as another watch. Conflicting models, prices and active duplicates still need review.
