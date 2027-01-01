@@ -1,5 +1,11 @@
 # Public Update Notes
 
+## 2027-01-01 — Reviewing availability after delivery
+
+A completed purchase could keep a product on the open-order list even after delivery. The review now checks every line and delivery date before excluding that order. It still stops on incomplete sales history or conflicting evidence.
+
+Tests covered mixed orders, missing timestamps and the seller dashboard at two screen widths in light and dark mode. The review does not change stock or retry rejected prices.
+
 ## 2027-01-01 — Checking the path for order alerts
 
 The messaging service was reachable, but the worker timed out when it checked for new orders. We tested an existing route to the same queue and matched a signed request to the application log. Tests also confirmed that the worker stops after a timeout or redirect. Delivery to recipients still needs confirmation from a real order.
